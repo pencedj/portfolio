@@ -3,24 +3,24 @@
     "path": "C:/Users/djpen/OneDrive/Desktop/ISA 401/portfolio/index.html",
     "project_path": "index.html",
     "type": "html",
-    "hash": "0",
+    "hash": "843812717",
     "contents": "",
-    "dirty": true,
+    "dirty": false,
     "created": 1788286020009.0,
     "source_on_save": false,
     "relative_order": 1,
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "144,27",
-        "scrollLine": "143"
+        "cursorPosition": "124,5",
+        "scrollLine": "136"
     },
     "folds": "",
-    "lastKnownWriteTime": 1788285785,
+    "lastKnownWriteTime": 1788288572,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1788287982634,
+    "last_content_update": 1788288572228,
     "read_only": false,
     "read_only_alternatives": []
 }
