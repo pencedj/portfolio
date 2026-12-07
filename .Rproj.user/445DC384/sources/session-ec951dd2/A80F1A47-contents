@@ -157,6 +157,32 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <a href="https://github.com/pencedj/portfolio/tree/main/projects/project-2" rel="noopener">Files</a>
 </p>
 </article>
+<article>
+<h3>What Factors Contribute to Winning in the NFL? | ISA 401 Final Project</h3>
+<p class="meta">Fall 2026</p>
+
+<p>This project examines factors associated with winning in the NFL across the 2021–2025 seasons, including quarterback spending, offensive and defensive efficiency, home-field advantage, and stadium environments.</p>
+
+<p>My individual contributions included cleaning data acquired through web scraping and R packages from three sources, consolidating the processed data into a single Excel workbook, developing and analyzing two visualizations, organizing our Tableau storyboard, and recording our technical presentation explaining our code and analytical approach.</p>
+
+<p>Our team found that offensive efficiency had the strongest relationship with winning, while secondary performance, quarterback efficiency, home-field advantage, and environmental familiarity were also associated with team success. We also found that greater financial investment in quarterbacks does not necessarily translate into more wins.</p>
+
+<ul class="chips">
+<li>R</li>
+<li>Tableau</li>
+<li>Web scraping</li>
+<li>Data cleaning</li>
+<li>Data integration</li>
+<li>Data validation</li>
+<li>Data visualization</li>
+<li>Exploratory data analysis</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/pencedj/ISA401-Final-Project" rel="noopener">Team GitHub Repository</a>
+&middot;
+<a href="https://public.tableau.com/app/profile/dylan.pence/viz/FinalGroupWorkWithStoryboard/WhatDrivesWinningintheNFL" rel="noopener">Tableau Storyboard</a>
+</p>
+</article>
 </section>
 <section>
 <h2>Education</h2>
